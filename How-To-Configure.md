@@ -19,7 +19,9 @@
 **debug-mode:** If enabled, outputs usefull information about what the plugin does
 
 **content:** set the pages: For each page you put the next number like in the default config. For each line in a page u put a 
+
 `- 'and here the line'.` 
+
 If the line doesn't fit, it will still be put in the next line in the book. Just look and the defaults, there you can see it better.
 
 The plugin supports **PlaceholderAPI** in the following strings: accept-text, kick-text and content (the pages in the book).

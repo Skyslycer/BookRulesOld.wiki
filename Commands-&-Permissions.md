@@ -14,7 +14,7 @@
 
 **/bookrules declinetrules [player]** - decline the rules for a player
 
-**Permissions: **
+**Permissions:**
 
 **bookrules.rules** - /acceptrules; /declinerules; /rulebook; open the book on join; reopen the book if the rules aren't accepted
 

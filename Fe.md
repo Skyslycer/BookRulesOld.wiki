@@ -1,0 +1,6 @@
+- Open a book to a player on his first join with the contents configured.
+- At the last page the player will be able to accept or decline the rules.
+- If a player wants to remove their accepted status, they can either type /declinerules or type /rulebook to open the book again and click on decline.
+- The player can type /rulebook to open the book again.
+- You can reload the plugin in-game and remove/add a players status as accepted/not accepted.
+- Full UUID support.

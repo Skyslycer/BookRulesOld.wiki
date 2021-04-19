@@ -1,1 +1,6 @@
 ### Sections
+- **[Home](https://github.com/Skyslycer/BookRules/wiki)**
+- **[Features](https://github.com/Skyslycer/BookRules/wiki/Features)**
+- **[Commands & Permission](https://github.com/Skyslycer/BookRules/wiki/Commands-&-Permissions)**
+- **[How To Configure](https://github.com/Skyslycer/BookRules/wiki/How-To-Configure)**
+- [Contributors](https://github.com/Skyslycer/BookRules/wiki/Contributors)

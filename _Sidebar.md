@@ -1,3 +1,5 @@
+![BookRules](https://imgur.com/a/kD9RHTz)
+
 ### Sections
 - **[Home](https://github.com/Skyslycer/BookRules/wiki)**
 - **[Features](https://github.com/Skyslycer/BookRules/wiki/Features)**

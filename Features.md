@@ -4,3 +4,4 @@
 - The player can type /rulebook to open the book again.
 - You can reload the plugin in-game and remove/add a players status as accepted/not accepted.
 - Full UUID support.
+- MySQL and file data saving.

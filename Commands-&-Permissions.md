@@ -1,27 +1,38 @@
 **Commands:**
 
-**/acceptrules** - accept the rules
+`/acceptrules` - accept the rules
 
-**/declinerules** - decline the rules
+`/declinerules` - decline the rules
 
-**/rulebook** - open the book again (if you didn't accept the rules it opens automaticly again)
+`/rulebook` - open the book again (if you didn't accept the rules it opens automatically again)
 
-**/bookrules** - admin command
+`/bookrules` - admin command
 
-**/bookrules reload** - reload the configuration
+`/bookrules reload` - reload the configuration
 
-**/bookrules acceptrules [player]** - accept the rules for a player
+`/bookrules status [player]` - check the status of a player
 
-**/bookrules declinetrules [player]** - decline the rules for a player
+`/bookrules acceptrules [player]` - accept the rules for a player
+
+`/bookrules declinetrules [player]` - decline the rules for a player
 
 **Permissions:**
 
-**bookrules.rules** - /acceptrules; /declinerules; /rulebook; open the book on join; reopen the book if the rules aren't accepted
+`bookrules.commands` - all /bookrules reload, acceptrules, declinerules
 
-**bookrules.commands** - all /bookrules reload, acceptrules, declinerules
+`bookrules.reload` - /bookrules reload
 
-**bookrules.reload** - /bookrules reload
+`bookrules.status` - /bookrules status [player]
 
-**bookrules.acceptrules** - /bookrules acceptrules [player]
+`bookrules.acceptrules` - /bookrules acceptrules [player]
 
-**bookrules.declinerules** - /bookrules declinerules [player]
+`bookrules.declinerules` - /bookrules declinerules [player]
+
+_Only works with permission mode:_
+`bookrules.accept` - /acceptrules
+
+`bookrules.decline` - /declinerules
+
+`bookrules.rulebook` - /rulebook
+
+`bookrules.onjoin` - open the book when a player joins and didn't accept the rules

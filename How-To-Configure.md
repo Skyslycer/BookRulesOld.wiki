@@ -16,12 +16,21 @@
 
 **use-permissions:** Should the permission bookrules.rules be enabled?
 
-**debug-mode:** If enabled, outputs usefull information about what the plugin does
+**debug-mode:** If enabled, outputs useful information about what the plugin does
 
-**content:** set the pages: For each page you put the next number like in the default config. For each line in a page u put a 
+**storage-method:** The storage method. Either `local` or `mysql`.
+
+**mysql:**
+`host`: The IP of the MySQL server
+`port`: The port of the MySQL server
+`username` and `password`: Login credentials
+`database`: The database name
+`prefix`: The table prefix
+
+**content:** Set the pages: For each page, you put the next number like in the default config. For each line in a page, you put a 
 
 `- 'and here the line'.` 
 
 If the line doesn't fit, it will still be put in the next line in the book. Just look and the defaults, there you can see it better.
 
-The plugin supports **PlaceholderAPI** in the following strings: accept-text, kick-text and content (the pages in the book).
+The plugin supports **PlaceholderAPI** in the following strings: accept-text, kick-text, and content (the pages in the book).

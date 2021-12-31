@@ -29,6 +29,7 @@
 `bookrules.declinerules` - /bookrules declinerules [player]
 
 _Only works with permission mode:_
+
 `bookrules.accept` - /acceptrules
 
 `bookrules.decline` - /declinerules

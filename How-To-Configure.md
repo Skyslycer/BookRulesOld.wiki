@@ -36,7 +36,7 @@ Example:
 `content:
   '1':
     - '&7[&61&7] &6Don''t grief!'
-   - '&7[&62&7] &6Don''t hack!'[/code]`
+    - '&7[&62&7] &6Don''t hack!'`
 This plugin supports clickable/hoverable text and makes gradients easy to make. It is done through MiniMessage parsing. If you want to deep dive into the possibilities you have with MiniMessage, you should visit the Adventure Documentation.
 Example:
 `  '3':

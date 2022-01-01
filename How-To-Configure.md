@@ -27,9 +27,25 @@
 `database`: The database name
 `prefix`: The table prefix
 
-**content:** Set the pages: For each page, you put the next number like in the default config. For each line in a page, you put a 
-
-`- 'and here the line'.` 
+**content:** Set the pages:
+For each page, you put the next number like in the default config. For each line on a page, u put a
+`- 'and here the line'.`
+If the line doesn't fit, it will still be put in the next line in the book.
+Just look and the defaults, there you can see it better.
+Example:
+`content:
+  '1':
+    - '&7[&61&7] &6Don''t grief!'
+   - '&7[&62&7] &6Don''t hack!'[/code]`
+This plugin supports clickable/hoverable text and makes gradients easy to make. It is done through MiniMessage parsing. If you want to deep dive into the possibilities you have with MiniMessage, you should visit the Adventure Documentation.
+Example:
+`  '3':
+     - 'MiniMessage examples:'
+    - '<click:run_command:/say hello>Click</click> to say hello'
+    - '<hover:show_text:''<red>test''>hover :)</hover>'
+    - ' '
+    - 'If you need help configuring, go to the wiki!'
+    - 'http://bit.ly/bookrules-wiki'`
 
 If the line doesn't fit, it will still be put in the next line in the book. Just look and the defaults, there you can see it better.
 

@@ -36,7 +36,7 @@ If the line doesn't fit, it will still be put in the next line in the book.
 Just look and the defaults, there you can see it better.
 
 Example:
-````
+````yaml
 content:
   '1':
     - '&7[&61&7] &6Don''t grief!'
@@ -46,7 +46,7 @@ content:
 This plugin supports clickable/hoverable text and makes gradients easy to make. It is done through MiniMessage parsing. If you want to deep dive into the possibilities you have with MiniMessage, you should visit the Adventure Documentation.
 
 Example:
-````
+````yaml
   '3':
     - 'MiniMessage examples:'
     - '<click:run_command:/say hello>Click</click> to say hello'

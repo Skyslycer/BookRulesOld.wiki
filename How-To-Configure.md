@@ -21,15 +21,10 @@
 **storage-method:** The storage method. Either `local` or `mysql`.
 
 **mysql:**
-
 `host`: The IP of the MySQL server
-
 `port`: The port of the MySQL server
-
 `username` and `password`: Login credentials
-
 `database`: The database name
-
 `prefix`: The table prefix
 
 **content:** Set the pages:

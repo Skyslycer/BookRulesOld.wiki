@@ -20,12 +20,12 @@
 
 **storage-method:** The storage method. Either `local` or `mysql`.
 
-**mysql:**
-`host`: The IP of the MySQL server
-`port`: The port of the MySQL server
-`username` and `password`: Login credentials
-`database`: The database name
-`prefix`: The table prefix
+**mysql:**  
+`host`: The IP of the MySQL server    
+`port`: The port of the MySQL server  
+`username` and `password`: Login credentials  
+`database`: The database name    
+`prefix`: The table prefix  
 
 **content:** Set the pages:
 For each page, you put the next number like in the default config. For each line on a page, you put a

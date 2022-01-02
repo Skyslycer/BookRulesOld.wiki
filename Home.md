@@ -3,4 +3,4 @@
 
 Click through the pages to know how to use it! If you have an issue, click on the **issues** tab and report your issue!
 
-To ask for support join my **Discord** server: https://discord.gg/MJkVb2NMPS
+To ask for support join my **Discord** server: https://discord.gg/jTkfTDGr5c

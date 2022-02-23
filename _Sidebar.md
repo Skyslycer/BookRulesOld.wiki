@@ -6,4 +6,4 @@
 - [Contributors](https://github.com/Skyslycer/BookRules/wiki/Contributors)
 
 Discord:
-[https://discord.gg/jTkfTDGr5c](https://discord.gg/jTkfTDGr5c)
+[https://discord.gg/C8US3QmXhJ](https://discord.gg/C8US3QmXhJ)
